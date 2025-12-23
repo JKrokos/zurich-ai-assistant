@@ -1,0 +1,30 @@
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@400;700&display=swap");
+@import "tailwindcss";
+
+:root {
+  --font-inter: "Inter", "sans-serif";
+  --sbb-red: #e2001a;
+  --sbb-gray-bg: #f7f7f7;
+}
+
+html,
+body,
+#root {
+  height: 100%;
+}
+
+body {
+  font-family: var(--font-inter);
+  background: var(--sbb-gray-bg);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+::selection {
+  background: var(--sbb-red);
+  color: white;
+}
+
+h1, h2, h3 {
+  letter-spacing: -0.01em;
+}
